@@ -1,0 +1,16 @@
+# === HELPERS ===
+def get_locations(name):
+    """
+    Return a list of dicts like:
+    [{"name": "MIAMI, FL", "code": "USMIA"}, {"name": "FORT LAUDERDALE, FL", "code": "USFLL"}]
+    Handles single or multiple entries.
+    """
+    entry = hapag_cities.get(name)
+    if isinstance(entry, list):
+        return [
+            {"name": e.get("businessLocationName"), "code": e.get("businessLocode")}
+            for e in entry if e.get("businessLocode")
+        ]
+    elif isinstance(entry, dict):
+        return [{"name": entry.get("businessLocationName"), "code": entry.get("businessLocode")}]
+    return []

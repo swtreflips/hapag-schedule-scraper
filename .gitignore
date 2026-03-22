@@ -1,0 +1,22 @@
+# Output (all runtime-generated files)
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv/
+venv/
+.conda/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+
+# Reference data and input sample are tracked (needed to run the project)
+# Do NOT add *.json, *.csv, or *.geojson here
