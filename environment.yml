@@ -1,11 +1,13 @@
 name: schedules
 channels:
-  - conda-forge
   - defaults
 dependencies:
   - python=3.11
-  - pandas
-  - geopandas
-  - requests
-  - geopy
-  - shapely
+  - pip
+  - pip:
+    - pandas
+    - requests
+    - geopy
+    - shapely==2.0.7
+    - fiona==1.9.6
+    - geopandas==1.0.1
